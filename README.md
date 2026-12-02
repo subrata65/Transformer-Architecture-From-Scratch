@@ -11,3 +11,4 @@ Deep knowledge:
 2)How FeedForwarNeuralNetwork help the traning and why we use GELU activation funtion over ReLU
 3)why we use Add&Norm layer(x-mean)/sqrt(std+epsilon)
  **This model have less accuracy if we run it by 400 or 500 epochs then it will be perform better 
+ for more information :-https://github.com/subrata65/Transformer-Architecture-From-Scratch/blob/main/A%20Detail%20Discussion%20on%20Transformer%202.pdf
